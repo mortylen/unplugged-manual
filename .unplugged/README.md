@@ -30,6 +30,7 @@ fi
 Open your whole project in the editor, not just the `.unplugged` folder. Choose **one** prompt and attach it to the agent as a file or paste its content into the conversation.
 
 - **[Existing project](prompts/existing-project.md):** the agent first reads the permitted sources, shows a proposal and waits. By default, after approval it may write only documentation. You can restrict the scope or add a specific task, for example: "Map only the export. As the example, explain how to accept readings in MWh."
+- **Project still in progress:** use the [prompt for an existing project](prompts/existing-project.md). Say which parts already work and which are unfinished or only planned. The agent maps only the finished parts and lists the rest as gaps.
 - **[New project](prompts/new-project.md):** add the application requirements, the environment and what must work offline. The agent first proposes the first working scenario. It prepares the manual based on the actual implementation.
 
 **Before approving,** check what the agent may read, where it will write and who will see the result. If something already exists at the target path, ask for a proposed diff. Writing documentation, changing code and running commands are separate permissions.
@@ -45,7 +46,7 @@ For a trial, choose a task other than the one on the card. Without the agent's h
 
 ## Maintaining the manual
 
-After the application changes, check the affected map rows, links and examples. If you use an agent, give it the [prompt for updating or processing notes](STANDARD.md#6-short-prompts-for-follow-up-work).
+After the application changes, check the affected map rows, links and examples. If you use an agent, give it the [prompt for updating or processing notes](STANDARD.md#6-short-prompts-for-follow-up-work). In a project that is still in progress, update the manual after each finished part, not after every commit.
 
 The optional [rules template](templates/AGENTS.md.template) is not active. If your tool supports `AGENTS.md`, you can add selected rules to your project after reviewing them. Do not replace existing rules. This file is not needed to read the manual.
 
