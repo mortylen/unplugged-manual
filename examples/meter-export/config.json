@@ -1,0 +1,6 @@
+{
+  "input_dir": "data",
+  "output_dir": "out",
+  "delimiter": ";",
+  "columns": ["time", "meter", "kwh"]
+}

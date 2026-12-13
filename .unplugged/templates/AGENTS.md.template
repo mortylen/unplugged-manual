@@ -1,0 +1,10 @@
+# Working with the developer manual
+
+Before a change, find the relevant responsibility in the functional map of the [manual](docs/DEVELOPER.md) and follow the flow from the entry point to the result. Respect the existing project rules and the scope of the task. If the manual and the code disagree, point out the difference; do not assume that either the documentation or the implementation is automatically correct.
+
+- Map only implemented activities, not hypothetical questions. For a new responsibility, add a row: functional area, responsibility, implementation entry point. In the third column, give a symbol, key or path in backticks and a local link. Keep the version and map markers, exact names and messages.
+- When extending, show where the new part plugs in, the pattern it follows and the impact on other consumers. Add another card only for a different procedure or risk. Separate the current state from the goal of the example. Put `<!-- unplugged:card -->` above a descriptive heading. Link from the map directly to each card and to specific chapters of guides.
+- When behavior changes, check the map, settings, shared parts and the tests of both changed and unchanged behavior. Which wrong change would the test reveal, and what could imitate the error? Fix only the affected rows and links. A verification date belongs to a test that was actually performed.
+- For an audit or request analysis, only read. Give the evidence, impact, smallest necessary change and the way to verify it. Fix nothing without approval.
+- When processing [notes](docs/NOTES.md), keep the origin of each entry. Mark your own questions as agent exploration, not as field or drill. Verify the answer and propose the smallest addition to the manual. Leave unresolved questions open. Do not delete notes automatically.
+- At the end, distinguish conclusions from reading, tests performed and unverified steps. Instructions for working with the manual are not permission to change code or run commands.

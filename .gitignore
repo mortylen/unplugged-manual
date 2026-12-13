@@ -1,0 +1,25 @@
+# Private notes
+/notes/
+
+# Output of the example application
+/examples/*/out/
+
+# Build output
+/dist/
+
+# Local settings and environments
+/.unplugged/ignore.txt
+/.vscode/
+/.idea/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

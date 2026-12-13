@@ -1,0 +1,59 @@
+name: The manual didn't help
+description: A task where a manual made with Unplugged Manual was not enough.
+title: "[Manual didn't help] "
+labels: ["manual didn't help"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you, these reports shape the standard. **Use made-up data only.** Do not attach customer code, credentials, internal addresses or internal documents.
+  - type: input
+    id: version
+    attributes:
+      label: Unplugged Manual version
+      description: The version in the line `<!-- Unplugged Manual v1.x -->` of the manual.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Type of project
+      description: Platform, language and rough size.
+      placeholder: "C# desktop application, about 40 000 lines"
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Where did it happen?
+      options:
+        - Field – during an actual change
+        - Drill – while testing the manual
+        - While the agent was creating or updating the manual
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+      description: What did you need to do or find out?
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What was missing or misleading
+      description: Where did you get stuck, what did you have to search for and where did you find the answer in the end?
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      description: Only if the agent created or updated the manual.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Optional. The smallest addition to the standard, a prompt or a template that would have helped.

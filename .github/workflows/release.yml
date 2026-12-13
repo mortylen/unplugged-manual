@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Run the tests
+        run: |
+          python -B -m unittest discover -s tests
+          (cd examples/meter-export && python -B -m unittest)
+      - name: Check the format version
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          format="${version%.*}"
+          if ! grep -q "Unplugged Manual v${format}" .unplugged/STANDARD.md; then
+            echo "::error::.unplugged/STANDARD.md does not mention Unplugged Manual v${format}"
+            exit 1
+          fi
+      - name: Build the package
+        run: |
+          mkdir dist
+          zip -r "dist/unplugged-manual-${GITHUB_REF_NAME#v}.zip" .unplugged
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME" dist/*.zip
+          --title "Unplugged Manual ${GITHUB_REF_NAME#v}"
+          --generate-notes

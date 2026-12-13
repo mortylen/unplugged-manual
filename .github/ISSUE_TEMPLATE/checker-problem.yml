@@ -1,0 +1,45 @@
+name: Checker problem
+description: tools/check_manual.py reports a wrong finding, misses an error or crashes.
+title: "[Checker] "
+labels: ["checker"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please reduce the problem to a small made-up manual. Do not attach customer code or internal documents.
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Unplugged Manual release or commit, Python version and operating system.
+      placeholder: "1.0.0, Python 3.12, Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: "python tools/check_manual.py my-app --fail-on medium"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output and exit code
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Smallest manual that shows the problem
+      description: The part of docs/DEVELOPER.md and the project files it refers to.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
