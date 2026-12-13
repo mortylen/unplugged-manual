@@ -7,6 +7,8 @@ All notable changes to Unplugged Manual are listed here. The format is based on 
 ### Added
 
 - Guidance for applications that are still in progress: use the prompt for an existing project, say which parts are unfinished and update the manual after each finished part.
+- How to choose the language of the manual.
+- A security policy in `SECURITY.md`.
 
 ### Changed
 
