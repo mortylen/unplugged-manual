@@ -4,7 +4,7 @@ All notable changes to Unplugged Manual are listed here. The format is based on 
 
 ## [Unreleased]
 
-## [1.0.0] – not yet released
+## [1.0.0] – 2026-12-13
 
 First public release.
 
