@@ -42,6 +42,8 @@ You need an AI coding agent that can read the project files and write documentat
    | The application is still in progress | [Prepare the manual](.unplugged/prompts/existing-project.md) | Say which parts already work and which are unfinished or only planned. |
    | You are starting a new project | [Build the application with a manual](.unplugged/prompts/new-project.md) | Describe what the application should do and what must work without a network. |
 
+   The prompts are in English, but the manual can be in any language. Say which one, for example "Write the manual in French." The `<!-- … -->` markers and the exact names from the code and the application stay unchanged.
+
 3. Review the proposed scope, files and locations. If the `docs/` folder is published automatically, agree on a suitable place for internal information. Only then approve writing.
 4. Open the resulting manual and compare at least one described procedure with the source code.
 
@@ -80,7 +82,7 @@ The check does not replace a test by a person.
 
 ## Contributing
 
-Reports of cases where a manual did not help are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report them, how to propose changes to the standard and how to run the tests. Changes are listed in the [changelog](CHANGELOG.md).
+Reports of cases where a manual did not help are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report them, how to propose changes to the standard and how to run the tests. Report security problems privately as described in [SECURITY.md](SECURITY.md). Changes are listed in the [changelog](CHANGELOG.md).
 
 ## License
 

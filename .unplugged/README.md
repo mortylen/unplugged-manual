@@ -33,6 +33,8 @@ Open your whole project in the editor, not just the `.unplugged` folder. Choose 
 - **Project still in progress:** use the [prompt for an existing project](prompts/existing-project.md). Say which parts already work and which are unfinished or only planned. The agent maps only the finished parts and lists the rest as gaps.
 - **[New project](prompts/new-project.md):** add the application requirements, the environment and what must work offline. The agent first proposes the first working scenario. It prepares the manual based on the actual implementation.
 
+**Language:** the prompts are in English, but the manual can be in any language. Say which one, for example "Write the manual in French." The `<!-- … -->` markers and the exact names from the code and the application stay unchanged.
+
 **Before approving,** check what the agent may read, where it will write and who will see the result. If something already exists at the target path, ask for a proposed diff. Writing documentation, changing code and running commands are separate permissions.
 
 ## Where to find the result
