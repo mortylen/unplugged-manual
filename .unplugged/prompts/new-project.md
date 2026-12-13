@@ -1,6 +1,6 @@
 # Prompt: new project with a manual for offline work
 
-The application requirements are in my message. The goal is a first working scenario that another developer can later modify without internet, AI or help from the author. Read `.unplugged/STANDARD.md`. If the standard or the requirements are missing, ask for them. The templates in `.unplugged/templates/` are patterns, not instructions to copy automatically.
+The application requirements are in my message. The goal is a first working scenario that another developer can later modify without internet, AI or help from the author. Read `.unplugged/RULES.md`. If the rules or the requirements are missing, ask for them. The templates in `.unplugged/templates/` are patterns, not instructions to copy automatically.
 
 ## 1. Agreement – read only
 

@@ -1,6 +1,6 @@
 # Unplugged Manual 1.0 – package guide
 
-This folder contains text materials for an AI agent: [rules](STANDARD.md), [prompts](prompts/) and [templates](templates/). **The package contains no executable scripts.** You do not need Python to prepare or use the manual.
+This folder contains text materials for an AI agent: [rules](RULES.md), [prompts](prompts/) and [templates](templates/). **The package contains no executable scripts.** You do not need Python to prepare or use the manual.
 
 ## Placing the package
 
@@ -41,22 +41,22 @@ Open your whole project in the editor, not just the `.unplugged` folder. Choose 
 
 By default, the resulting documents go to `docs/` in the application root, **not into the templates folder**.
 
-- **`docs/DEVELOPER.md`** – in the [manual](templates/docs/DEVELOPER.md), look up an activity by its input or result. The [functional map](STANDARD.md#functional-map) points you to a specific place in the implementation. A change card is a detailed example of one change, including the test and rollback.
+- **`docs/DEVELOPER.md`** – in the [manual](templates/docs/DEVELOPER.md), look up an activity by its input or result. The [functional map](RULES.md#functional-map) points you to a specific place in the implementation. A change card is a detailed example of one change, including the test and rollback.
 - **`docs/NOTES.md`** – in the [notes](templates/docs/NOTES.md), write down what you had to look up. Separate an actual change from a drill and from the agent's open questions. Do not write personal data or credentials here.
 
 For a trial, choose a task other than the one on the card. Without the agent's help, try to find out whether changing a setting is enough, where the result is decided and how you will verify that you did not affect another function.
 
 ## Maintaining the manual
 
-After the application changes, check the affected map rows, links and examples. If you use an agent, give it the [prompt for updating or processing notes](STANDARD.md#6-short-prompts-for-follow-up-work). In a project that is still in progress, update the manual after each finished part, not after every commit.
+After the application changes, check the affected map rows, links and examples. If you use an agent, give it the [prompt for updating or processing notes](RULES.md#6-short-prompts-for-follow-up-work). In a project that is still in progress, update the manual after each finished part, not after every commit.
 
 The optional [rules template](templates/AGENTS.md.template) is not active. If your tool supports `AGENTS.md`, you can add selected rules to your project after reviewing them. Do not replace existing rules. This file is not needed to read the manual.
 
 ## Checking the manual
 
-Go from each map row to the relevant chapter or source. Verify that the name in the third column leads to the described behavior and that each card can be opened directly from the map. Also check [how paths and values are written](STANDARD.md#how-to-write-links-and-values).
+Go from each map row to the relevant chapter or source. Verify that the name in the third column leads to the described behavior and that each card can be opened directly from the map. Also check [how paths and values are written](RULES.md#how-to-write-links-and-values).
 
-Links can also be checked with the separate tool in the `tools/` folder of the full Unplugged Manual repository. It is not part of this package. If you do not have it, continue with the [test by a person](STANDARD.md#7-how-to-verify-usability).
+Links can also be checked with the separate tool in the `tools/` folder of the full Unplugged Manual repository. It is not part of this package. If you do not have it, continue with the [test by a person](RULES.md#7-how-to-verify-usability).
 
 ## Updating the package
 

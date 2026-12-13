@@ -23,8 +23,8 @@ jobs:
         run: |
           version="${GITHUB_REF_NAME#v}"
           format="${version%.*}"
-          if ! grep -q "Unplugged Manual v${format}" .unplugged/STANDARD.md; then
-            echo "::error::.unplugged/STANDARD.md does not mention Unplugged Manual v${format}"
+          if ! grep -q "Unplugged Manual v${format}" .unplugged/RULES.md; then
+            echo "::error::.unplugged/RULES.md does not mention Unplugged Manual v${format}"
             exit 1
           fi
       - name: Build the package

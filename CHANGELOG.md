@@ -12,7 +12,8 @@ All notable changes to Unplugged Manual are listed here. The format is based on 
 
 ### Changed
 
-- The standard and the prompt for an existing project list unfinished and planned parts as gaps instead of map rows and base illustrative cards on finished flows.
+- `.unplugged/STANDARD.md` is now `.unplugged/RULES.md`, and the documentation no longer calls Unplugged Manual a standard. Existing manuals and markers stay valid. When updating, replace the whole `.unplugged/` folder, because the prompts now read `RULES.md`.
+- The rules and the prompt for an existing project list unfinished and planned parts as gaps instead of map rows and base illustrative cards on finished flows.
 
 ## [1.0.0] – 2026-12-13
 
@@ -20,7 +21,7 @@ First public release.
 
 ### Added
 
-- Standard 1.0 with rules for the functional map, change cards, readiness for offline work and usability tests.
+- Rules for the functional map, change cards, readiness for offline work and usability tests.
 - Prompts for an existing project and for a new project.
 - Templates for `docs/DEVELOPER.md`, `docs/NOTES.md`, `README.md`, `CHANGELOG.md` and `AGENTS.md`.
 - A runnable example application, [`examples/meter-export`](examples/meter-export/), with a finished manual.
