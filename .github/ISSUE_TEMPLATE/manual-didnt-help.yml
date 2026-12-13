@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you, these reports shape the standard. **Use made-up data only.** Do not attach customer code, credentials, internal addresses or internal documents.
+        Thank you, these reports shape the rules. **Use made-up data only.** Do not attach customer code, credentials, internal addresses or internal documents.
   - type: input
     id: version
     attributes:
@@ -56,4 +56,4 @@ body:
     id: suggestion
     attributes:
       label: Suggested improvement
-      description: Optional. The smallest addition to the standard, a prompt or a template that would have helped.
+      description: Optional. The smallest addition to the rules, a prompt or a template that would have helped.

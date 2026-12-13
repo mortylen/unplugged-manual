@@ -4,7 +4,7 @@ Unplugged Manual runs nothing in your project. The `.unplugged/` package contain
 
 ## What to report privately
 
-- Wording in the standard, the prompts or the templates that could lead an agent to run commands, change code, or put credentials, internal addresses or personal data into a manual without the user's approval.
+- Wording in the rules, the prompts or the templates that could lead an agent to run commands, change code, or put credentials, internal addresses or personal data into a manual without the user's approval.
 - A way to make the checker read other files outside the checked project, write files or run anything.
 
 Other problems, including a manual that did not help, belong in a public issue as described in `CONTRIBUTING.md`.

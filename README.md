@@ -2,11 +2,11 @@
 
 **A developer manual that still works when the AI, the internet and the original author are gone.**
 
-AI agents write more and more of our code. The result works until someone has to change it on a customer's machine with no network, no agent and nobody who remembers how it was built. Unplugged Manual is an open standard with prompts and templates that make your AI agent write a short, verifiable developer manual from the source code. The result is plain Markdown that a colleague can read in any text editor.
+AI agents write more and more of our code. The result works until someone has to change it on a customer's machine with no network, no agent and nobody who remembers how it was built. Unplugged Manual is a set of prompts and templates that make your AI agent write a short, verifiable developer manual from the source code. The result is plain Markdown that a colleague can read in any text editor.
 
 **Nothing to install.** Creating, reading or updating the manual needs neither this repository nor Python.
 
-[See a finished manual](examples/meter-export/docs/DEVELOPER.md) · [Package guide](.unplugged/README.md) · [Standard 1.0](.unplugged/STANDARD.md)
+[See a finished manual](examples/meter-export/docs/DEVELOPER.md) · [Package guide](.unplugged/README.md) · [Rules 1.0](.unplugged/RULES.md)
 
 ## When you need it
 
@@ -51,13 +51,13 @@ You need an AI coding agent that can read the project files and write documentat
 
 ## Keeping the manual up to date
 
-The manual describes one version of the application. When you finish a feature or change behavior, give your agent the [update prompt](.unplugged/STANDARD.md#6-short-prompts-for-follow-up-work). A new activity usually needs only one new row in the functional map.
+The manual describes one version of the application. When you finish a feature or change behavior, give your agent the [update prompt](.unplugged/RULES.md#6-short-prompts-for-follow-up-work). A new activity usually needs only one new row in the functional map.
 
 In a project that is still in progress, update the manual after each finished part, not after every commit. Until a part is finished, the manual lists it under gaps. If your agent supports `AGENTS.md`, the optional [rules template](.unplugged/templates/AGENTS.md.template) tells it to update the manual together with the code.
 
 ## How to check that the manual helps
 
-Give a colleague who does not know the application a small task without a ready-made procedure. Without AI and internet, can they find the right part of the program, decide whether a setting is enough and explain how they will verify the result? Write down what took them long to find. See the [detailed test procedure](.unplugged/STANDARD.md#7-how-to-verify-usability).
+Give a colleague who does not know the application a small task without a ready-made procedure. Without AI and internet, can they find the right part of the program, decide whether a setting is enough and explain how they will verify the result? Write down what took them long to find. See the [detailed test procedure](.unplugged/RULES.md#7-how-to-verify-usability).
 
 **Reading the manual offline is not the same as building the application offline.** Prepare the right version of the sources, the tools, the dependencies and the test data in advance. Try the original version in a disconnected environment.
 
@@ -75,14 +75,14 @@ The check does not replace a test by a person.
 
 | Path | Content |
 |---|---|
-| [`.unplugged/`](.unplugged/) | The package you copy into your project: [standard](.unplugged/STANDARD.md), [prompts](.unplugged/prompts/) and [templates](.unplugged/templates/). |
+| [`.unplugged/`](.unplugged/) | The package you copy into your project: [rules](.unplugged/RULES.md), [prompts](.unplugged/prompts/) and [templates](.unplugged/templates/). |
 | [`examples/meter-export/`](examples/meter-export/) | A small runnable application with a finished manual. |
 | [`tools/`](tools/) | The optional checker. |
 | [`tests/`](tests/) | Tests of the checker, including a check of the example manual. |
 
 ## Contributing
 
-Reports of cases where a manual did not help are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report them, how to propose changes to the standard and how to run the tests. Report security problems privately as described in [SECURITY.md](SECURITY.md). Changes are listed in the [changelog](CHANGELOG.md).
+Reports of cases where a manual did not help are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report them, how to propose changes to the rules and how to run the tests. Report security problems privately as described in [SECURITY.md](SECURITY.md). Changes are listed in the [changelog](CHANGELOG.md).
 
 ## License
 

@@ -2,7 +2,7 @@
 
 Work in the project root. Prepare a manual for a colleague who does not know this software, for working at a customer site **without internet, AI or help from the original author**. They must be able to decide even on a request I am not giving you today. The default mode is **documentation only**.
 
-Read `.unplugged/STANDARD.md` and the patterns in `.unplugged/templates/docs/`. If they are missing, stop and say what you need. Respect the restrictions in my message. When only reading the project and creating documentation is allowed, the approved documents are the only exception to the ban on writing. If writing is not allowed at all, give the proposal only in your reply.
+Read `.unplugged/RULES.md` and the patterns in `.unplugged/templates/docs/`. If they are missing, stop and say what you need. Respect the restrictions in my message. When only reading the project and creating documentation is allowed, the approved documents are the only exception to the ban on writing. If writing is not allowed at all, give the proposal only in your reply.
 
 ## 1. Exploration – read only
 
