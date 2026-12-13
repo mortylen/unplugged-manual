@@ -8,9 +8,9 @@ The manual explains **what the application does, where those decisions are made 
 
 **The functional map covers the main implemented activities across the entire permitted scope. A change card shows one practical example of a change.** The example given in the request does not automatically set the boundaries of the exploration. An explicit restriction to a module or to part of the sources always takes precedence.
 
-1. Follow inputs and outputs: screens, commands, public interfaces, settings, files and also automated jobs without a screen. Compare local guides with the sources. Separate the implementation from plans and unverified claims.
+1. Follow inputs and outputs: screens, commands, public interfaces, settings, files and also automated jobs without a screen. Compare local guides with the sources. Separate the implementation from plans, unfinished parts and unverified claims. Unfinished and planned parts belong in the gaps, not in the map.
 2. For each area, find a concrete entry point and find out where the result is determined. Separate independent decisions, even if they share a file or a class. Do not describe every method.
-3. Present the list of areas, the gaps and a proposal for one card. Use the request or a documented change. If neither exists, propose an **illustrative example** based on a real flow and have it confirmed. Do not attribute it to the customer.
+3. Present the list of areas, the gaps and a proposal for one card. Use the request or a documented change. If neither exists, propose an **illustrative example** based on a real, finished flow and have it confirmed. Do not attribute it to the customer.
 
 For example, with CSV, **writing** may determine the row format, **sorting** the order of records and **merging** the number of output files. If they are controlled independently, they belong in three rows. If sorting does not exist in the program, do not add it to the map.
 
@@ -99,7 +99,7 @@ Write the shared procedure once. Before the trip, try it with approval in a clea
 
 Use them even without a permanent rules file. For read-only tasks, write nothing.
 
-- **Update after a change:** "Compare the change with the functional map, flow, card and tests. Verify both the responsibility and the entry point. A new activity usually only needs a new row. Fix only what would mislead a colleague. Change the verification date only after a new test."
+- **Update after a change:** "Compare the change with the functional map, flow, card and tests. Verify both the responsibility and the entry point. A new activity usually only needs a new row; if it was listed as a gap, remove it there. Fix only what would mislead a colleague. Change the verification date only after a new test."
 - **Request analysis:** "Do not implement. Find an existing setting or the smallest change, the affected flows, risks, an example of verification and reasons to postpone. Separate assumptions from facts."
 - **Manual audit / usability test:** "First solve a new request using only the manual. Only then compare the procedure with the code. What did you find only in the code? Give the problem, impact, evidence and the smallest addition. Fix nothing."
 - **Processing [notes](templates/docs/NOTES.md):** "Keep the origin of each entry: field, drill or agent exploration. Verify the answer, propose the smallest fix and, after confirmation, link the note to the result. Leave unclear items open. Do not delete notes automatically."

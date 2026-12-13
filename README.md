@@ -39,12 +39,19 @@ You need an AI coding agent that can read the project files and write documentat
    | Situation | Prompt for the agent | What to add |
    |---|---|---|
    | The application already exists | [Prepare the manual](.unplugged/prompts/existing-project.md) | Nothing else is needed. Optionally limit the scope or name an example change. |
+   | The application is still in progress | [Prepare the manual](.unplugged/prompts/existing-project.md) | Say which parts already work and which are unfinished or only planned. |
    | You are starting a new project | [Build the application with a manual](.unplugged/prompts/new-project.md) | Describe what the application should do and what must work without a network. |
 
 3. Review the proposed scope, files and locations. If the `docs/` folder is published automatically, agree on a suitable place for internal information. Only then approve writing.
 4. Open the resulting manual and compare at least one described procedure with the source code.
 
-**For an existing project, by default the agent only creates the approved documentation.** It should not change code, rewrite the original guides or run the application, the build or the tests. These are instructions for the agent, not a technical limit on its permissions. Work on a copy and review the resulting changes.
+**For an application that already exists, finished or not, by default the agent only creates the approved documentation.** It should not change code, rewrite the original guides or run the application, the build or the tests. These are instructions for the agent, not a technical limit on its permissions. Work on a copy and review the resulting changes.
+
+## Keeping the manual up to date
+
+The manual describes one version of the application. When you finish a feature or change behavior, give your agent the [update prompt](.unplugged/STANDARD.md#6-short-prompts-for-follow-up-work). A new activity usually needs only one new row in the functional map.
+
+In a project that is still in progress, update the manual after each finished part, not after every commit. Until a part is finished, the manual lists it under gaps. If your agent supports `AGENTS.md`, the optional [rules template](.unplugged/templates/AGENTS.md.template) tells it to update the manual together with the code.
 
 ## How to check that the manual helps
 

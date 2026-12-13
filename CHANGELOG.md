@@ -4,6 +4,14 @@ All notable changes to Unplugged Manual are listed here. The format is based on 
 
 ## [Unreleased]
 
+### Added
+
+- Guidance for applications that are still in progress: use the prompt for an existing project, say which parts are unfinished and update the manual after each finished part.
+
+### Changed
+
+- The standard and the prompt for an existing project list unfinished and planned parts as gaps instead of map rows and base illustrative cards on finished flows.
+
 ## [1.0.0] – 2026-12-13
 
 First public release.
