@@ -80,6 +80,10 @@ The check does not replace a test by a person.
 | [`tools/`](tools/) | The optional checker. |
 | [`tests/`](tests/) | Tests of the checker, including a check of the example manual. |
 
+## Related projects
+
+- [AIContext](https://github.com/aicontext-dev/aicontext) keeps the instructions for AI coding agents (`AGENTS.md`, `CLAUDE.md`, Copilot and Cursor rules) in one reviewed source. Unplugged Manual covers the other side: the manual for the person who has to work without an agent.
+
 ## Contributing
 
 Reports of cases where a manual did not help are the most valuable contribution. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report them, how to propose changes to the rules and how to run the tests. Report security problems privately as described in [SECURITY.md](SECURITY.md). Changes are listed in the [changelog](CHANGELOG.md).
